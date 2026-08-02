@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# PyInstaller build output
+build/
+dist/
+
+# Inno Setup output
+installer/Output/
+Output/
+
+# Compiled executables
+*.exe
+
+# SEGGER J-Link installer (do not redistribute; see redist/ README)
+installer/redist/*.exe
+
+# Firmware images (don't commit binaries)
+firmware/*.bin
+firmware/*.hex
+firmware/*.elf
+
+# Runtime log produced by the app
+flash_log.csv
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

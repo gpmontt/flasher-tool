@@ -1,0 +1,16 @@
+Put the SEGGER J-Link installer for Windows here, e.g.:
+
+    JLink_Windows_x86_64.exe
+
+Download it from:
+    https://www.segger.com/downloads/jlink/  (J-Link Software and Documentation Pack)
+
+Then, in installer.iss, set the JLinkSrc and JLinkExe macros to the EXACT file
+name you downloaded (the name includes the version).
+
+If you prefer NOT to bundle the SEGGER installer (for licensing reasons), leave
+this folder empty: the .iss will detect it's missing and show the operator a
+message telling them to install J-Link manually.
+
+LICENSING NOTE: review SEGGER's terms before redistributing their installer
+outside your organization.

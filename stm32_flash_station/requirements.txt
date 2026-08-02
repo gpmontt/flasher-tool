@@ -1,0 +1,4 @@
+pylink-square>=1.0
+pyusb>=1.2
+# Build only (not required at runtime):
+pyinstaller>=6.0
